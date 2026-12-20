@@ -5,6 +5,8 @@ A tiny always-on-top macOS window that shows what is on the clipboard — the pi
 ![macOS](https://img.shields.io/badge/macOS-15.4+-blue)
 ![Swift](https://img.shields.io/badge/Swift-5-orange)
 
+![A screenshot copied on an iPhone and, on the Mac beside it, the widget showing that screenshot over a message it is about to be pasted into](screenshot.png)
+
 ## Screenshots
 
 | Receiving from iPhone | Arrived | Text | History |
